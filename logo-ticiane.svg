@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Ticiane Vasconcelos — identidade visual</title><desc id="desc">Monograma TV dourado sobre fundo bordô com detalhes inspirados em tecido acetinado.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#160306"/><stop offset=".48" stop-color="#3b050d"/><stop offset="1" stop-color="#190306"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0c9"/><stop offset=".45" stop-color="#c99a5b"/><stop offset="1" stop-color="#80502c"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#a20b24"/><stop offset=".5" stop-color="#4b0713"/><stop offset="1" stop-color="#170307"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<path d="M0 0H350C245 90 265 190 125 310C70 360 35 375 0 390Z" fill="url(#red)"/>
+<path d="M0 0C120 85 105 205 0 390" fill="none" stroke="#bd1a36" stroke-width="8" opacity=".55"/>
+<path d="M0 0C160 135 170 150 520 0" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<path d="M1200 800H800C930 690 1030 700 1200 530Z" fill="url(#red)"/>
+<path d="M1200 800C1050 690 1045 690 800 800" fill="none" stroke="#b31431" stroke-width="8" opacity=".55"/>
+<path d="M1200 530C1080 625 1060 690 800 800" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<path d="M0 680C140 780 230 800 400 800" fill="none" stroke="#710b1d" stroke-width="22" opacity=".5"/>
+<g opacity=".16" filter="url(#glow)" stroke="#d7a96b" fill="none"><path d="M250 390Q600 80 950 390" stroke-width="3"/></g>
+<g text-anchor="middle">
+ <text x="600" y="445" font-family="Georgia,serif" font-size="330" fill="url(#gold)" letter-spacing="-25">TV</text>
+ <path d="M360 405C480 300 555 540 720 385S900 255 1010 285" fill="none" stroke="url(#gold)" stroke-width="5"/>
+ <path d="M365 410C510 500 640 385 760 300" fill="none" stroke="#e5c18a" stroke-width="2"/>
+ <text x="600" y="555" font-family="Georgia,serif" font-size="66" letter-spacing="8" fill="#f0d6a8">TICIANE VASCONCELOS</text>
+ <path d="M210 595H535M665 595H990" stroke="url(#gold)" stroke-width="2"/>
+ <path d="M600 574L614 595L600 616L586 595Z" fill="url(#gold)"/>
+</g></svg>
