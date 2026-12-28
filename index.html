@@ -27,6 +27,14 @@
     .navlinks a:hover{color:var(--wine)}
     .navlinks .navcta{background:var(--wine);color:white;padding:13px 20px}
     .hero{background:linear-gradient(118deg,var(--wine) 0%,var(--wine-deep) 100%);color:white;position:relative;overflow:hidden}
+
+    .hero::after,.quote::before{content:"";position:absolute;inset:-35% -18%;pointer-events:none;z-index:0;opacity:.34;background:repeating-linear-gradient(108deg,transparent 0 34px,rgba(255,239,222,.10) 42px,rgba(25,0,8,.18) 57px,transparent 72px),linear-gradient(105deg,transparent 18%,rgba(255,229,204,.12) 38%,rgba(20,0,6,.18) 51%,rgba(255,229,204,.08) 67%,transparent 82%);filter:blur(1px);transform:translate3d(-3%,0,0) skewY(-5deg);animation:fabricWave 12s ease-in-out infinite alternate}
+    .hero::after{z-index:0}
+    .hero-inner{z-index:1}
+    .quote{position:relative;overflow:hidden}
+    .quote::before{z-index:0;opacity:.28;inset:-45% -25%;animation-duration:15s}
+    .quote>*{position:relative;z-index:1}
+    @keyframes fabricWave{0%{transform:translate3d(-4%,1%,0) skewY(-6deg) scale(1.02);background-position:0 0,0 0}50%{transform:translate3d(2%,-1%,0) skewY(2deg) scale(1.06);background-position:110px 0,0 0}100%{transform:translate3d(5%,2%,0) skewY(-3deg) scale(1.03);background-position:220px 0,0 0}}
     .hero:before{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(182,154,123,.23);border-radius:50%;right:28%;top:-390px;box-shadow:0 0 0 35px rgba(182,154,123,.035),0 0 0 75px rgba(182,154,123,.025)}
     .hero-inner{min-height:590px;display:grid;grid-template-columns:1.02fr .98fr;align-items:stretch;gap:72px;padding-top:66px;padding-bottom:66px;position:relative;z-index:1}
     .hero-copy{align-self:center;max-width:560px;padding:18px 0}
