@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "advogadaticiane",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-17",
+  "upload_source_maps": true,
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "vars": {
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "ALLOWED_ORIGINS": "https://evanilsonalmeida077-fabricante.github.io"
+  }
+}
