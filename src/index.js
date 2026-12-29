@@ -4,7 +4,7 @@
  * GEMINI_API_KEY must be configured as a Cloudflare Worker Secret.
  */
 const GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
-const DEFAULT_MODEL = "gemini-2.5-flash";
+const DEFAULT_MODEL = "gemini-3.5-flash-lite";
 const DEFAULT_ALLOWED_ORIGINS = ["https://evanilsonalmeida077-fabricante.github.io"];
 const MAX_BODY_BYTES = 32 * 1024;
 const MAX_PROMPT_CHARS = 8000;
@@ -67,7 +67,10 @@ async function handleGemini(request, env) {
   if (typeof messages === "string") return json({ error: messages }, 400, cors);
 
   // Do not let callers choose arbitrary upstream model names.
-  const model = env.GEMINI_MODEL === DEFAULT_MODEL ? env.GEMINI_MODEL : DEFAULT_MODEL;
+  const model =
+    typeof env.GEMINI_MODEL === "string" && env.GEMINI_MODEL.trim()
+      ? env.GEMINI_MODEL.trim()
+      : DEFAULT_MODEL;
   const payload = {
     contents: messages.map((m) => ({
       role: m.role === "assistant" ? "model" : "user",
